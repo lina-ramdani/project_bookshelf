@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Book Shelf</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div>
+        <h1>📚 BookShelf</h1>
+
+        <form action="" class="form">
+            <h2>Add your books:</h2>
+            <table>
+                <tr>
+                    <td><input type="text" placeholder="Book Title" id="titre"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" placeholder="Author Name" id="auteur"></td>
+                </tr>
+                <tr>
+                    <td><textarea placeholder="Short Summary"  id="resume" ></textarea></td>
+                </tr>
+                <tr>
+                    <td><input type="text" placeholder="Publication Date" id="pdate"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" placeholder="Written Date" id="wdate"></td>
+                </tr>
+                <tr>
+                    <td><input type="text" placeholder="Document Link" id="lien"></td>
+                </tr>
+            </table>
+        
+            <button type="button" class="btn_book" onclick="add()">Add Book</button>
+        </form>
+    </div>
+
+    <div id="books"></div>
+
+
+<script src="script.js"></script> 
+</body>
+</html>
+
